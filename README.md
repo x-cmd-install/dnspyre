@@ -48,12 +48,12 @@ Total: **7,675** lines of code across **53** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-04 | 0 | 1 | 6 | 0 | 0 | 1 |
-| 90d | 2026-09-04 | 0 | 5 | 8 | 0 | 0 | 4 |
-| last180d | 2026-06-06 | 1 | 33 | 9 | 0 | 0 | 41 |
-| 360d | 2025-12-08 | 9 | 82 | 10 | 1 | 0 | 122 |
-| last720d | 2024-12-13 | 12 | 116 | 10 | 5 | 0 | 156 |
+| 30d | 2026-11-04 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 1 | 6 | 0 | 0 | 1 |
+| 90d | 2026-09-05 | 0 | 4 | 8 | 0 | 0 | 4 |
+| last180d | 2026-06-07 | 1 | 33 | 9 | 0 | 0 | 41 |
+| 360d | 2025-12-09 | 9 | 82 | 10 | 1 | 0 | 122 |
+| last720d | 2024-12-14 | 12 | 116 | 10 | 5 | 0 | 156 |
 
 ## Release assets
 
@@ -96,14 +96,6 @@ Total: **7,675** lines of code across **53** files in the top 5 languages.
 | [dnspyre_windows_arm64.tar.gz](https://github.com/Tantalor93/dnspyre/releases/download/v3.12.0/dnspyre_windows_arm64.tar.gz) | 16.3 MiB | `native/win/arm64` |
 | [dnspyre_windows_arm64.tar.gz.sig](https://github.com/Tantalor93/dnspyre/releases/download/v3.12.0/dnspyre_windows_arm64.tar.gz.sig) | 96 B | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/dnspyre). **2** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.12.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for dnspyre lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dnspyre` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -113,4 +105,4 @@ Install metadata for dnspyre lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T23:03:45Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T12:18:49Z._
