@@ -38,7 +38,7 @@ Total: **7,675** lines of code across **53** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 338 · **Forks**: 30 · **Open issues**: 18 · **Contributors**: 9
+- **Stars**: 338 · **Forks**: 31 · **Open issues**: 18 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **7,675** lines of code across **53** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 1 | 6 | 0 | 0 | 1 |
-| 90d | 2026-09-06 | 0 | 4 | 8 | 0 | 0 | 4 |
-| last180d | 2026-06-08 | 1 | 32 | 9 | 0 | 0 | 41 |
-| 360d | 2025-12-10 | 9 | 82 | 10 | 1 | 0 | 122 |
-| last720d | 2024-12-15 | 12 | 116 | 10 | 5 | 0 | 156 |
+| 30d | 2026-11-06 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 1 | 6 | 0 | 0 | 1 |
+| 90d | 2026-09-07 | 0 | 4 | 8 | 0 | 0 | 3 |
+| last180d | 2026-06-09 | 1 | 32 | 9 | 0 | 0 | 39 |
+| 360d | 2025-12-11 | 9 | 80 | 10 | 1 | 0 | 117 |
+| last720d | 2024-12-16 | 12 | 116 | 10 | 5 | 0 | 156 |
 
 ## Release assets
 
@@ -105,4 +105,4 @@ Install metadata for dnspyre lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T05:29:09Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T05:06:00Z._
