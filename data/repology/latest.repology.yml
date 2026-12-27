@@ -1,3 +1,15 @@
+- repo: vaur
+  srcname: dnspyre-bin
+  binname: dnspyre-bin
+  visiblename: dnspyre-bin
+  version: 3.12.0
+  origversion: 3.12.0-1
+  status: newest
+  summary: High-QPS DNS benchmark tool
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: dnspyre-bin
   binname: dnspyre-bin
@@ -24,15 +36,3 @@
   origversion: null
   status: rolling
   summary: CLI tool for a high QPS DNS benchmark
-- repo: vaur
-  srcname: dnspyre-bin
-  binname: dnspyre-bin
-  visiblename: dnspyre-bin
-  version: 3.12.0
-  origversion: 3.12.0-1
-  status: newest
-  summary: High-QPS DNS benchmark tool
-  maintainers:
-    - ahp@aur
-  licenses:
-    - MIT
