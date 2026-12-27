@@ -33,7 +33,7 @@ Total: **7,675** lines of code across **53** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.12.0` (2026-08-08)
-- **Last commit**: 2026-10-31
+- **Last commit**: 2026-12-26
 - **Assets in release**: 36
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **7,675** lines of code across **53** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 365 · **Open PRs**: 10 · **Closed issues**: 15 · **Open issues**: 3 · **Commits**: 828
+- **Releases**: 77 · **Merged PRs**: 366 · **Open PRs**: 10 · **Closed issues**: 15 · **Open issues**: 3 · **Commits**: 829
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 1 | 3 | 0 | 0 | 1 |
-| 90d | 2026-09-27 | 0 | 1 | 7 | 0 | 0 | 1 |
-| last180d | 2026-06-29 | 1 | 30 | 9 | 0 | 0 | 39 |
-| 360d | 2025-12-31 | 8 | 73 | 10 | 1 | 0 | 110 |
-| last720d | 2025-01-05 | 12 | 115 | 10 | 5 | 0 | 155 |
+| 30d | 2026-11-27 | 0 | 1 | 2 | 0 | 0 | 1 |
+| last60d | 2026-10-28 | 0 | 2 | 3 | 0 | 0 | 1 |
+| 90d | 2026-09-28 | 0 | 2 | 7 | 0 | 0 | 2 |
+| last180d | 2026-06-30 | 1 | 31 | 9 | 0 | 0 | 30 |
+| 360d | 2026-01-01 | 8 | 74 | 10 | 1 | 0 | 111 |
+| last720d | 2025-01-06 | 12 | 115 | 10 | 5 | 0 | 156 |
 
 ## Release assets
 
@@ -96,6 +96,14 @@ Total: **7,675** lines of code across **53** files in the top 5 languages.
 | [dnspyre_windows_arm64.tar.gz](https://github.com/Tantalor93/dnspyre/releases/download/v3.12.0/dnspyre_windows_arm64.tar.gz) | 16.3 MiB | `native/win/arm64` |
 | [dnspyre_windows_arm64.tar.gz.sig](https://github.com/Tantalor93/dnspyre/releases/download/v3.12.0/dnspyre_windows_arm64.tar.gz.sig) | 96 B | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/dnspyre). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.12.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for dnspyre lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dnspyre` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +113,4 @@ Install metadata for dnspyre lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T03:59:37Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T03:42:12Z._
